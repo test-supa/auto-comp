@@ -1,0 +1,412 @@
+[
+  {
+    "task": "Click the number 5 button",
+    "app_name": "Calculator",
+    "steps": [
+      "Click the number 5 button"
+    ],
+    "success": true
+  },
+  {
+    "task": "Click the number 6 button",
+    "app_name": "Calculator",
+    "steps": [
+      "Click the number 6 button"
+    ],
+    "success": true
+  },
+  {
+    "task": "Click the number 7 button, then click the plus button, then click the number 3 button, then click the equals button",
+    "app_name": "Calculator",
+    "steps": [
+      "Click the 7 button",
+      "Click the plus button",
+      "Click the 3 button",
+      "Click the equals button"
+    ],
+    "success": true
+  },
+  {
+    "task": "Click the number 7 button, then click the plus button, then click the number 3 button, then click the equals button",
+    "app_name": "Calculator",
+    "steps": [
+      "Click the number 7 button",
+      "Click the plus button",
+      "Click the number 3 button",
+      "Click the equals button"
+    ],
+    "success": true
+  },
+  {
+    "task": "Click the number 7 button, then click the plus button, then click the number 3 button, then click the equals button",
+    "app_name": "Calculator",
+    "steps": [
+      "Click the 7 button",
+      "Click the plus button",
+      "Click the 3 button",
+      "Click the equals button"
+    ],
+    "success": true
+  },
+  {
+    "task": "Click the number 7 button, then click the plus button, then click the number 3 button, then click the equals button",
+    "app_name": "Calculator",
+    "steps": [
+      "Click the number 7 button",
+      "Click the plus button",
+      "Click the number 3 button",
+      "Click the equals button"
+    ],
+    "success": true
+  },
+  {
+    "task": "Click the number 9 button, then click the minus button, then click the number 4 button, then click the equals button",
+    "app_name": "Calculator",
+    "steps": [
+      "Click the number 9 button",
+      "Click the minus button",
+      "Click the number 4 button",
+      "Click the equals button"
+    ],
+    "success": true
+  },
+  {
+    "task": "Click the number 9 button, then click the minus button, then click the number 4 button, then click the equals button",
+    "app_name": "Calculator",
+    "steps": [
+      "Click the number 9 button",
+      "Click the minus button",
+      "Click the number 4 button",
+      "Click the equals button"
+    ],
+    "success": true
+  },
+  {
+    "task": "Go to google.com",
+    "app_name": "Safari",
+    "steps": [
+      "Click on the address bar",
+      "Type 'google.com' into the address bar",
+      "Press Enter to navigate"
+    ],
+    "success": false
+  },
+  {
+    "task": "Go to google.com",
+    "app_name": "Safari",
+    "steps": [
+      "Press Cmd+L to focus the address bar",
+      "Type 'google.com' into the address bar",
+      "Press Enter to navigate"
+    ],
+    "success": false
+  },
+  {
+    "task": "Go to google.com",
+    "app_name": "Safari",
+    "steps": [
+      "Press Cmd+L to focus the address bar",
+      "Type 'google.com'",
+      "Press Enter to navigate"
+    ],
+    "success": false
+  },
+  {
+    "task": "Go to google.com",
+    "app_name": "Safari",
+    "steps": [
+      "Press Cmd+L",
+      "Type 'google.com'",
+      "Press Enter"
+    ],
+    "success": true
+  },
+  {
+    "task": "Click the number 8 button, then click the multiply button, then click the number 2 button, then click the equals button",
+    "app_name": "Calculator",
+    "steps": [
+      "Click the 8 button",
+      "Click the multiply button",
+      "Click the 2 button",
+      "Click the equals button"
+    ],
+    "success": true
+  },
+  {
+    "task": "Type 'Google' into the address bar, then hit enter.",
+    "app_name": "Safari",
+    "steps": [
+      "Press Cmd+L to focus the address bar",
+      "Type 'Google' into the address bar",
+      "Press Enter to submit"
+    ],
+    "success": false
+  },
+  {
+    "task": "Type 'Google' into the address bar, then hit enter.",
+    "app_name": "Safari",
+    "steps": [
+      "Click on the address bar",
+      "Type 'KB-TEST: Google' into the address bar",
+      "Press Enter to submit"
+    ],
+    "success": false
+  },
+  {
+    "task": "Type 'Google' into the address bar, then hit enter.",
+    "app_name": "Safari",
+    "steps": [
+      "Click on the address bar",
+      "Type 'KB-TEST: Google' into the address bar",
+      "Press Enter"
+    ],
+    "success": true
+  },
+  {
+    "task": "Prioritize my unread emails",
+    "app_name": "Mail",
+    "steps": [
+      "Click on the 'Unread' folder in the sidebar"
+    ],
+    "success": false
+  },
+  {
+    "task": "Delegate to the email_agent to prioritize my inbox.",
+    "app_name": "Mail",
+    "steps": [
+      "Delegate to subagent email_agent to do Prioritize my unread emails"
+    ],
+    "success": true
+  },
+  {
+    "task": "Prioritize my unread emails",
+    "app_name": "Mail",
+    "steps": [
+      "Click on the Mail app icon in the Dock",
+      "Press Cmd+Shift+U to filter to unread emails",
+      "Click on the first unread email to open it",
+      "Click on the flag icon to mark it as important",
+      "Click on the next unread email to open it",
+      "Click on the flag icon to mark it as important",
+      "Repeat for remaining unread emails"
+    ],
+    "success": false
+  },
+  {
+    "task": "Delegate to the email_agent to prioritize my inbox.",
+    "app_name": "Mail",
+    "steps": [
+      "Delegate to subagent email_agent to do Prioritize my unread emails"
+    ],
+    "success": true
+  },
+  {
+    "task": "Prioritize my unread emails",
+    "app_name": "Mail",
+    "steps": [
+      "Click on the 'Unread' filter in the sidebar",
+      "Click on the 'Sort' button in the toolbar",
+      "Select 'Priority' from the sorting options dropdown"
+    ],
+    "success": false
+  },
+  {
+    "task": "Delegate to the email_agent to prioritize my inbox.",
+    "app_name": "Mail",
+    "steps": [
+      "Delegate to subagent email_agent to do Prioritize my unread emails"
+    ],
+    "success": true
+  },
+  {
+    "task": "Click on the 'Unread' smart mailbox in the sidebar",
+    "app_name": "Mail",
+    "steps": [
+      "Click on the 'Unread' smart mailbox in the sidebar"
+    ],
+    "success": true
+  },
+  {
+    "task": "Click on the 'Unread' smart mailbox",
+    "app_name": "Mail",
+    "steps": [
+      "Click on the 'Unread' smart mailbox in the sidebar"
+    ],
+    "success": true
+  },
+  {
+    "task": "Click on the first unread email in the inbox list",
+    "app_name": "Mail",
+    "steps": [
+      "Scroll down in the inbox list to locate the first unread email",
+      "Click on the first unread email in the inbox list"
+    ],
+    "success": false
+  },
+  {
+    "task": "Click on the first unread email to open it",
+    "app_name": "Mail",
+    "steps": [
+      "Click on the first unread email in the inbox list"
+    ],
+    "success": true
+  },
+  {
+    "task": "Prioritize my unread emails",
+    "app_name": "Mail",
+    "steps": [
+      "Click on the 'Unread' smart mailbox",
+      "Click on the first unread email to open it",
+      "Press Cmd+Shift+[ to mark the email as read",
+      "Click on the next unread email to open it",
+      "Press Cmd+Shift+[ to mark the email as read",
+      "Repeat steps 3-5 until all unread emails are processed"
+    ],
+    "success": false
+  },
+  {
+    "task": "Delegate to the email_agent to prioritize my inbox.",
+    "app_name": "Mail",
+    "steps": [
+      {
+        "action": "delegate",
+        "subagent": "email_agent",
+        "subtask": "Prioritize my unread emails"
+      }
+    ],
+    "success": true
+  },
+  {
+    "task": "Prioritize my unread emails",
+    "app_name": "Mail",
+    "steps": [
+      "Click on the Inbox to view all emails",
+      "Click on the 'Unread' filter to show only unread emails",
+      "Review the list of unread emails",
+      "Highlight any important emails by marking them with a flag",
+      {
+        "action": "delegate",
+        "subagent": "ReviewAgent",
+        "subtask": "Confirm priority levels for flagged emails"
+      }
+    ],
+    "success": false
+  },
+  {
+    "task": "Delegate to the email_agent to prioritize my inbox.",
+    "app_name": "Mail",
+    "steps": [
+      {
+        "action": "delegate",
+        "subagent": "email_agent",
+        "subtask": "Prioritize my unread emails"
+      }
+    ],
+    "success": true
+  },
+  {
+    "task": "Calculate 7 plus 3 and press equals",
+    "app_name": "Calculator",
+    "steps": [
+      "Click the '7' button",
+      "Click the '+' button",
+      "Click the '3' button",
+      "Click the '=' button"
+    ],
+    "success": true
+  },
+  {
+    "task": "Click on General in the sidebar, then click on About",
+    "app_name": "System Settings",
+    "steps": [
+      "Click on General in the sidebar",
+      "Click on About"
+    ],
+    "success": true
+  },
+  {
+    "task": "Compose a new email. In the To field type test@example.com. In the subject field type AgentOS Test Email. In the body type This email was composed automatically by AgentOS dual engine. Then save it as a draft by pressing Cmd+S.",
+    "app_name": "Mail",
+    "steps": [
+      "Click the 'Compose' button",
+      "Press Tab to focus the 'To' field",
+      "Type 'test@example.com'",
+      "Press Tab to focus the 'Subject' field",
+      "Type 'AgentOS Test Email'",
+      "Press Tab to focus the body field",
+      "Type 'This email was composed automatically by AgentOS dual engine'",
+      "Press Cmd+S to save as draft"
+    ],
+    "success": false
+  },
+  {
+    "task": "Compose a new email. In the To field type test@example.com. In the subject field type AgentOS Test Email. In the body type This email was composed automatically by AgentOS dual engine. Then save it as a draft by pressing Cmd+S.",
+    "app_name": "Mail",
+    "steps": [
+      "Click the Compose button",
+      "Type 'test@example.com'",
+      "Press Tab to move to Subject field",
+      "Type 'AgentOS Test Email'",
+      "Press Tab to move to Body",
+      "Type 'This email was composed automatically by AgentOS dual engine'",
+      "Press Cmd+S to save draft"
+    ],
+    "success": false
+  },
+  {
+    "task": "Compose a new email. In the To field type test@example.com. In the subject field type AgentOS Test Email. In the body type This email was composed automatically by AgentOS dual engine. Then save it as a draft by pressing Cmd+S.",
+    "app_name": "Mail",
+    "steps": [
+      "Press Cmd+N to compose a new email",
+      "Type 'test@example.com' into the To field",
+      "Press Tab to move to the Subject field",
+      "Type 'AgentOS Test Email' into the Subject field",
+      "Press Tab to move to the Body field",
+      "Type 'This email was composed automatically by AgentOS dual engine' into the Body field",
+      "Press Cmd+S to save the email as a draft"
+    ],
+    "success": false
+  },
+  {
+    "task": "Compose a new email. In the To field type test@example.com. In the subject field type AgentOS Test Email. In the body type This email was composed automatically by AgentOS dual engine. Then save it as a draft by pressing Cmd+S.",
+    "app_name": "Mail",
+    "steps": [
+      "Press Cmd+N to compose a new email",
+      "Type 'test@example.com' into the To field",
+      "Click on the Subject field",
+      "Type 'AgentOS Test Email' into the Subject field",
+      "Click on the body text area",
+      "Type 'This email was composed automatically by AgentOS dual engine' into the body",
+      "Press Cmd+S to save the draft"
+    ],
+    "success": false
+  },
+  {
+    "task": "Compose a new email. In the To field type test@example.com. In the subject field type AgentOS Test Email. In the body type This email was composed automatically by AgentOS dual engine. Then save it as a draft by pressing Cmd+S.",
+    "app_name": "Mail",
+    "steps": [
+      "Press Cmd+N to compose a new email",
+      "Type 'test@example.com' in the To field",
+      "Click on the Subject text field",
+      "Type 'AgentOS Test Email' in the Subject field",
+      "Click on the message body area",
+      "Type 'This email was composed automatically by AgentOS dual engine' in the body",
+      "Press Cmd+S to save as draft"
+    ],
+    "success": false
+  },
+  {
+    "task": "Compose a new email. Type test@example.com in To. Type AgentOS Test Email in Subject. Type This email was composed automatically by AgentOS dual engine in body. Save as draft.",
+    "app_name": "Mail",
+    "steps": [
+      "Press Cmd+N to open compose",
+      "Type 'test@example.com'",
+      "Click the Subject field",
+      "Type 'AgentOS Test Email'",
+      "Press Tab key",
+      "Type 'This email was composed automatically by AgentOS dual engine'",
+      "Press Cmd+S to save draft"
+    ],
+    "success": false
+  }
+]

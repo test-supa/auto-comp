@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.env
+*.mp3
+.DS_Store
+agent-os-middleware/venv/
+agent-os-middleware/__pycache__/
+agent-os-middleware/*.pyc
+agent-os-middleware/.env

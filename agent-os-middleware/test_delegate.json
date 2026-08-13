@@ -1,0 +1,6 @@
+{
+    "goal": "Delegate to the email_agent to prioritize my inbox.",
+    "target_app": "Mail",
+    "custom_instructions": "This is a test of the delegation system. You MUST return a 'delegate' action. Use 'email_agent' as the subagent, and 'Prioritize my unread emails' as the subtask.",
+    "kb_tags": []
+}

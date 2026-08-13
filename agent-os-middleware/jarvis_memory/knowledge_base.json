@@ -1,0 +1,27 @@
+{
+  "Calculator": {
+    "patterns": [
+      "For 'Click the 7 button', use node '7' (role=Button)",
+      "For 'Click the plus button', use node 'Add' (role=Button)",
+      "For 'Click the 3 button', use node '3' (role=Button)",
+      "For 'Click the equals button', use node 'Equals' (role=Button)",
+      "For 'Click the number 7 button', use node '7' (role=Button)",
+      "For 'Click the number 3 button', use node '3' (role=Button)",
+      "For 'Click the number 9 button', use node '9' (role=Button)",
+      "For 'Click the minus button', use node 'Subtract' (role=Button)",
+      "For 'Click the number 4 button', use node '4' (role=Button)",
+      "For 'Click the 8 button', use node '8' (role=Button)",
+      "For 'Click the multiply button', use node 'Multiply' (role=Button)",
+      "For 'Click the 2 button', use node '2' (role=Button)",
+      "For 'Click the '7' button', use node '7' (role=Button)",
+      "For 'Click the '+' button', use node 'Add' (role=Button)",
+      "For 'Click the '3' button', use node '3' (role=Button)",
+      "For 'Click the '=' button', use node 'Equals' (role=Button)"
+    ]
+  },
+  "Safari": {
+    "patterns": [
+      "For 'Click on the address bar', use node 'smart search field' (role=TextField)"
+    ]
+  }
+}

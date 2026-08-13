@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jarvis Native - UI Map</title>
+    <style>
+        body { font-family: -apple-system, sans-serif; background: #121212; color: white; padding: 20px; }
+        .node { margin-left: 20px; padding: 5px; border-left: 1px solid #333; }
+        .node-title { color: #4CAF50; font-weight: bold; }
+        .node-role { color: #888; font-size: 0.9em; }
+        .node-id { background: #E91E63; color: white; padding: 2px 6px; border-radius: 4px; font-size: 0.8em; margin-right: 8px;}
+        .interactive { cursor: pointer; }
+        .interactive:hover { background: #222; }
+        h1 { border-bottom: 1px solid #333; padding-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <h1>Jarvis Native Map</h1>
+    <p>Real-time view of active window UI elements.</p>
+    <div id="tree">Loading...</div>
+
+    <script>
+        const ws = new WebSocket(`ws://${location.host}/ws`);
+        const treeDiv = document.getElementById('tree');
+
+        ws.onmessage = (event) => {
+            const data = JSON.parse(event.data);
+            if (data.type === 'update') {
+                if (data.tree.error) {
+                    treeDiv.innerHTML = `<span style="color:red">${data.tree.error}</span>`;
+                } else {
+                    treeDiv.innerHTML = '';
+                    treeDiv.appendChild(renderNode(data.tree));
+                }
+            }
+        };
+
+        function renderNode(node) {
+            const div = document.createElement('div');
+            div.className = 'node';
+            
+            let html = '';
+            if (node.id !== undefined) {
+                html += `<span class="node-id">#${node.id}</span>`;
+                div.className += ' interactive';
+                div.onclick = (e) => {
+                    e.stopPropagation();
+                    ws.send(JSON.stringify({action: 'click', id: node.id}));
+                };
+            }
+            if (node.role) html += `<span class="node-role">[${node.role}]</span> `;
+            if (node.title) html += `<span class="node-title">${node.title}</span> `;
+            if (node.bounds) html += `<span style="color:#555;font-size:0.8em"> (${node.bounds.x},${node.bounds.y})</span>`;
+            
+            const content = document.createElement('div');
+            content.innerHTML = html || '<span class="node-role">[Container]</span>';
+            div.appendChild(content);
+
+            if (node.children && node.children.length > 0) {
+                node.children.forEach(child => {
+                    div.appendChild(renderNode(child));
+                });
+            }
+            return div;
+        }
+    </script>
+</body>
+</html>

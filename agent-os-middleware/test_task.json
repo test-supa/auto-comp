@@ -1,0 +1,6 @@
+{
+    "goal": "Type 'Google' into the address bar, then hit enter.",
+    "target_app": "Safari",
+    "custom_instructions": "DO NOT use the Cmd+L shortcut. You must click the address bar manually.",
+    "kb_tags": ["safari_rules"]
+}
